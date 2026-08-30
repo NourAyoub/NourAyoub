@@ -14,7 +14,7 @@
 - 🛠️ Hands-on with **Dart, Flutter, Supabase, SQL & Power BI**
 - 🌱 Currently focused on **Clean Architecture & State Management** in Flutter
 - 💬 Ask me about **Flutter, Dart, or anything mobile**
-- 📫 Reach me at **nourayoub1114@gmail.com**
+- 📫 **Email:** [nourayoub1114@gmail.com](mailto:nourayoub1114@gmail.com)
 
 ### 🛠️ Tech Stack
 
