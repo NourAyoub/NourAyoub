@@ -38,13 +38,12 @@
 | 🎮 [tic_tac_toe](https://github.com/NourAyoub/tic_tac_toe) | A full Tic Tac Toe console game written in **Dart** |
 | 🎯 [practice](https://github.com/NourAyoub/practice) | Solved **Dart exercises** & a mini project |
 
-> More projects are coming soon — some of my work stays private while it's in progress.
+> I'm always working on new projects — some stay private while they are in progress.
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NourAyoub&show_icons=true&count_private=true&theme=shades-of-purple&hide_border=true&rank_icon=github" alt="Nour's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NourAyoub&layout=compact&theme=shades-of-purple&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=NourAyoub&theme=shades-of-purple&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ### 📫 Let's Connect
